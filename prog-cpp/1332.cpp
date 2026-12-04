@@ -5,7 +5,7 @@
  * LIAC      : Leia N palavras. Cada uma é "one", "two" ou "three" com no máximo uma letra trocada. Mostre 1, 2 ou 3 para cada palavra.
  */
 
- #include <iostream>
+#include <iostream>
 #include <string>
 using namespace std;
 

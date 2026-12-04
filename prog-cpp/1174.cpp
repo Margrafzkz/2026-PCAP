@@ -5,7 +5,7 @@
  * LIAC     : Leia cem números reais num vector. Mostre, com a posição, os que são menores ou iguais a 10, com uma casa decimal.
  */
 
- #include <iostream>
+#include <iostream>
 #include <iomanip>
 #include <vector>
 using namespace std;

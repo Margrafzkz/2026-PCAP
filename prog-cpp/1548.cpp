@@ -1,6 +1,6 @@
 /*
  * Disciplina: 2026-PCAP
- * Problema : beecrowd 1259 - Pares e Impares Ordenados
+ * Problema : beecrowd 1548 
  * Autor    : Margraf
  * LIAC     : Leia N casos de teste. Em cada um, M notas, na ordem em que os estudantes estão na fila. A fila é reordenada da maior nota para a menor; mostre quantos estudantes ficaram na mesma posição em que estavam.
  */
